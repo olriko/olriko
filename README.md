@@ -9,10 +9,12 @@
    >-==o            ><(((o>                 ><>
 ```
 
-Hi, I'm Olivier. I'm a fullstack developer in Paris.
+Hi, I'm Olivier, a fullstack developer in Paris.
 
-I mostly write TypeScript, Vue and React. I love building things on the Cloudflare stack. Lately I've been using AI agents a lot, and I'm still figuring out what they're good at.
+I like owning the whole thing, from the auth and the APIs nobody sees to the interface everybody does. Mostly in TypeScript, with Vue or React.
 
-When I'm not coding I climb, ski, scuba dive or travel.
+AI is a game changer. It's changing how I build software, and I'd rather be early and learn as I go than watch from the side.
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/olivierhmn) or [Twitter](https://twitter.com/olriko42).
+Away from the screen I climb, ski and scuba dive.
+
+[LinkedIn](https://www.linkedin.com/in/olivierhmn) · [Twitter](https://twitter.com/olriko42)
