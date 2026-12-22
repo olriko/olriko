@@ -17,4 +17,4 @@ AI is a game changer. It's changing how I build software, and I'd rather be earl
 
 Away from the screen I climb, ski and scuba dive.
 
-[LinkedIn](https://www.linkedin.com/in/olivierhmn) · [Twitter](https://twitter.com/olriko42)
+[olriko.com](https://olriko.com) · [LinkedIn](https://www.linkedin.com/in/olivierhmn) · [Twitter](https://twitter.com/olriko42)
